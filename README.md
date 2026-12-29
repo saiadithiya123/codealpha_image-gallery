@@ -19,7 +19,7 @@ Aurora Gallery provides a clean browsing experience with image categories, visua
 aurora-gallery/
 │
 ├── index.html
-├── styles.css
+├── style.css
 ├── script.js
 └── README.md
 ```
