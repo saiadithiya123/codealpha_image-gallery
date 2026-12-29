@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="eyebrow">Editorial Archive</p>
+      <h1>Aurora Gallery</h1>
+    </div>
+    <div class="controls">
+      <div id="cats" class="chips">
+        <button data-cat="all" class="active">All</button>
+        <button data-cat="nature">Nature</button>
+        <button data-cat="city">City</button>
+        <button data-cat="objects">Objects</button>
+      </div>
+      <div id="tones" class="chips">
+        <button data-tone="none" class="active">Original</button>
+        <button data-tone="noir">Noir</button>
+        <button data-tone="warm">Warm</button>
+        <button data-tone="vivid">Vivid</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="gallery" class="gallery"></main>
+
+  <div id="modal" class="modal">
+    <button id="close" class="close">&times;</button>
+    <button id="prev" class="nav">&#8249;</button>
+    <figure>
+      <img id="modal-img" alt="">
+      <figcaption>
+        <span id="modal-cat"></span>
+        <h2 id="modal-title"></h2>
+        <small id="count"></small>
+      </figcaption>
+    </figure>
+    <button id="next" class="nav">&#8250;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
